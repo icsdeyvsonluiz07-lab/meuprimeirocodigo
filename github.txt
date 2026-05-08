@@ -1,0 +1,6 @@
+https://github.com/icsdeyvsonluiz07-lab/meuprimeirocodigo.git
+deyvsonluiz07
+deyvsonluiz07@gmail.com
+
+git config --global user.name "deyvsonluiz"
+git config --global user.email "icsdeyvsonluiz07"
